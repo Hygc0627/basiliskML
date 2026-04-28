@@ -1,0 +1,5 @@
+hydea_iterations 214
+hydea_initial_raw 39947.89767581707
+hydea_final_raw 3.835819471483193e-05
+baseline_iterations 229
+baseline_final_raw 2.694187051410318e-06

@@ -1,0 +1,17 @@
+name: ML4CFD
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - openmpi
+  - petsc
+  - petsc4py
+  - mpi4py
+  - pybind11
+  - h5py
+  - tensorboard
+  - pytorch
+
